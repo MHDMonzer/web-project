@@ -1,0 +1,238 @@
+
+/* Start Variables */
+:root {
+  --main-color: #10cab7;
+  --secondary-color: #2c4755;
+  --section-padding: 60px;
+  --section-background: #f6f6f6;
+  --main-duration: 0.5s;
+}
+/* End Variables *//* start  main elements */
+*{
+    box-sizing: border-box;
+}
+body{
+  font-family: "Work Sans", sans-serif;
+}
+
+
+/* it will let all elemnts start toghether */
+.container{
+  padding-left: 15px;
+  padding-right: 15px;
+  margin-left: auto;
+  margin-right: auto;
+}
+/* end main elements */
+
+
+/* start header element  */
+header{
+  padding: 20px;
+}
+header .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header .container img{
+  width: 60px;
+}
+.spans{
+  display: flex;
+  width: 30px;
+  height: 30px;
+  flex-wrap: wrap;
+  flex-direction: row-reverse;
+}
+.spans span {
+  width: 100%;
+  background-color: black;
+  height: 2px;
+}
+ .spans .second-span{
+  width: 20px;
+  transition: .5s;
+}
+header .links{
+  position: relative;
+}
+.links ul{
+  list-style: none;
+  display: none;
+  position: absolute;
+  padding: 0;
+  margin: 0;
+  right: 0;
+  display: none;
+  z-index: 1;
+}
+header .links ul::before{
+  content: "";
+  border-width: 10px;
+  border-style: solid;
+  border-color: transparent transparent #f6f6f6 transparent;
+  position: absolute;
+  right: 5px;
+  top: -20px;
+}
+ .links ul li a{
+  text-decoration: none;
+  color: black;
+ }
+  .links ul li{
+    background-color: #f6f6f6;
+    width: 180px;
+    padding:10px ;
+    text-align: center;
+  }
+.spans:hover .second-span{
+  width: 100%;
+}
+.links:hover ul {
+  display: block;
+}
+/* end header element  */
+
+
+/* star landing style  */
+.landing {
+  background-image: url("/images/landing.jpg");
+  background-size: cover;
+}
+.landing .container{
+  display: flex;
+  justify-content: center;
+}
+.landing .container .landing-text{
+  margin-top: 200px;
+  margin-bottom: 200px;
+}
+.landing .container h1{
+  font-size: 50px;
+  color: var(--main-color);
+} 
+/* end landing style  */
+
+/* start section elemnt  */
+section {
+  background-color: #f6f6f6;
+  height: 350px;
+  
+}
+
+section .container .products{
+  width: 100%;
+  display: flex;
+  padding: 15px;
+}
+section .container .products .first-product{
+  width: calc(100%/3);
+  padding: 10px;
+  background-color: #f6f6f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+section .container .products .first-product div{
+  width: 100%;
+  padding: 15px;
+  text-align: center;
+}
+section .container .products .first-product i{
+  font-size: 45px;
+  color: var(--main-color);
+}
+section .container .products .first-product .head-text{
+  font-weight: bold;
+}
+/* end section elemnt  */
+/* start services  */
+.services h1 {
+  color: #a8a6a6;
+  width: 100%;
+  text-align: center;
+  font-size: 70px;
+}
+
+.services .container .for-servieces{
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr ;
+}
+.services .container .for-servieces .first-service{
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  
+}
+.services .container .for-servieces .first-service i{
+  font-size: 45px;
+  color: var(--main-color);
+}
+.services .container .for-servieces .first-service div{
+  width: 100%;
+  padding: 15px;
+}
+/* end services  */
+
+.contact {
+  height: 350px;
+}
+
+.contact h1 {
+  color: #a8a6a6;
+  width: 100%;
+  text-align: center;
+  font-size: 70px;
+}
+.contact .container .for-find{
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.contact .container .for-find i{
+  font-size: 45px;
+  color: var(--main-color);
+}
+.footer{
+  background-color: var(--main-color);
+  height: 50px;
+}
+.footer .container{
+  text-align: center;
+  padding: 10px;
+  font-size: 20px;
+}
+
+
+@media (min-width:350px){
+  .container {
+    width: 350px;
+  }
+
+
+}
+
+
+/* Small */
+@media (min-width: 768px) {
+  .container {
+    width: 750px;
+  }
+
+}
+/* Medium */
+@media (min-width: 992px) {
+  .container {
+    width: 970px;
+  }
+}
+/* Large */
+@media (min-width: 1200px) {
+  .container {
+    width: 1170px;
+  }
+}
